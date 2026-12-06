@@ -1,6 +1,6 @@
 <!-- Put openwatchlist-labs-banner.svg at profile/openwatchlist-labs-banner.svg in openwatchlist-labs/.github -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openwatchlist-labs/.github/main/openwatchlist-labs-banner.svg" alt="OpenWatchlist Labs. Explainable, governed sanctions screening" width="100%">
+  <img src="https://raw.githubusercontent.com/openwatchlist-labs/.github/openwatchlist-labs-banner.svg" alt="OpenWatchlist Labs. Explainable, governed sanctions screening" width="100%">
 </p>
 
 <p align="center">
